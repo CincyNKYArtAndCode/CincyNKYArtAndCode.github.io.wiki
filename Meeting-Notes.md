@@ -1,4 +1,4 @@
-On Fri, Jul 14, 2017 at 4:15 PM, Lisa Koepke <lisa@lisakoepke.com> wrote:
+On Fri, Jul 14, 2017 at 4:15 PM, Lisa Koepke wrote:
 Meeting held on second floor of Hellman Center
 Lisa, Jim, Patrick, Zach (welcome)
 
