@@ -7,3 +7,9 @@ An example Processing sketch:
 Generative Design Code: http://www.generative-gestaltung.de/code
 
 REZA Interactive Art: http://www.syedrezaali.com/#/ofxui-project-showcase/
+
+WebVR information: https://webvr.info/
+
+AFrame javascript library for VR: https://aframe.io/
+
+AR.js javascript library for marker based AR: https://github.com/jeromeetienne/AR.js
